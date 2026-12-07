@@ -81,7 +81,7 @@ test-SPM-integration:
 	(sh ./Scripts/test-spm.sh)
 
 build-swift6:
-	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=iOS Simulator' AEPPLACES_SWIFT_VERSION=6.0
+	xcodebuild build -workspace $(PROJECT_NAME).xcworkspace -scheme $(PROJECT_NAME) -destination 'generic/platform=iOS Simulator' AEPPLACES_SWIFT_VERSION=6.0 AEPPLACES_WARNINGS_AS_ERRORS=YES
 
 test-swift6-consumer:
 	(sh ./Scripts/test-swift6-consumer.sh)
